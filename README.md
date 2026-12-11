@@ -1,4 +1,4 @@
-# Hi, I'm Bahar Almasi 👋
+# Hi, I'm Bahar ❀ 👋
 
 Data Analyst with a strong focus on analytics, machine learning, fraud detection, and business intelligence.  
 Passionate about transforming raw data into actionable insights through statistical analysis, predictive modeling, and data-driven decision-making.
